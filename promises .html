@@ -1,0 +1,25 @@
+<html>
+<body>
+<h2> classes inheritance</h2>
+<p id='demo'></p>
+<script>
+ class car{
+ constructor(brand) {
+
+ this.carname= brand;
+ }
+  get cam() {
+  return this.carname;
+  }
+ set cam(x) {
+ this.carname=x;
+}
+ }
+
+  let mycar = new car("ford");
+ mycar.cam="volvo"; // use setter to change the name of car//
+  document.getElementById("demo").innerHTML=mycar.cam;
+
+ </script>
+</body>
+</html>

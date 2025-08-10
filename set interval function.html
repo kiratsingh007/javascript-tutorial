@@ -1,0 +1,21 @@
+<html>
+<body>
+<h2> setinterval function </h2>
+<p id="demo" > </p>
+
+<script>
+setInterval(myfunction,1000);
+ 
+function myfunction(){
+  let d= new Date();
+ document.getElementById("demo").innerHTML= 
+   d.getHours()+ ":" + 
+   d.getMinutes()+ ":" +
+   d.getSeconds();  }
+
+  
+</script>
+
+
+</body>
+</html>

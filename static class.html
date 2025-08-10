@@ -1,0 +1,22 @@
+<html>
+<body>
+<h2> javascript  static classes</h2>
+<h3> A static method is created  wih <b>keyword static </b> and you can use only call the method on the class itself </h3>
+<p id='demo'></p>
+<script>
+ class car{
+ constructor(name) {
+
+ this.carname= name;
+ }
+   static hello(){
+  return "hello my name is harkirat singh";
+ }
+}
+  const mycar = new car("ford");
+ //you can call the method on the car class//
+  document.getElementById("demo").innerHTML=car.hello();
+
+ </script>
+</body>
+</html>

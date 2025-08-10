@@ -1,0 +1,9 @@
+<html>
+<body>
+<h2>my  first javascript program</h2>
+<p id='demo'></p>
+<script>
+document.getElementById("demo").innerHtml="hello brother";
+</script>
+</body>
+</html>

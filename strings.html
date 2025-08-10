@@ -1,0 +1,43 @@
+
+<html>
+<body>
+  <h2>String Methods</h2>
+  <p id="demo"></p>
+  <p id="demo1"></p>
+  <p id="demo2"></p>
+  <p id="demo3"></p>
+  <p id="demo4"></p>
+  <p id="demo5"></p>
+  <p id="demo6"></p>
+  <p id="demo7"></p>
+  <p id="demo8"></p>
+  <p id="demo9"></p>
+  <p id="demo10"></p>
+  <p id="demo11"></p>
+  <p id="demo12"></p>
+
+  <script>
+    let text = "   GAKFJAKHGAKFMKJAVMILMIJMGJMLNBIKMH    ";
+    let text2 = "hhfkjnfhkn";
+     let text4="           hhgjbhxjbv   "
+     let text6= "5";
+  
+    document.getElementById("demo").innerHTML = "The length of the text is: " + text.length;
+    document.getElementById("demo1").innerHTML = "The character at position 6 is: " + text.charAt(6);
+    document.getElementById("demo2").innerHTML = "Char code at position 4 is: " + text.charCodeAt(4);
+    document.getElementById("demo3").innerHTML = "Character using at(2) method: " + text.at(2);
+    
+    // Slicing methods
+    document.getElementById("demo4").innerHTML = "This is normal slicing: " + text.slice(7, 13);
+    document.getElementById("demo5").innerHTML = "This is the substr method: " + text.substr(2, 7);
+    document.getElementById("demo6").innerHTML = "Converting text2 to uppercase: " + text2.toUpperCase();
+    document.getElementById("demo7").innerHTML = "Converting text to lowercase: " + text.toLowerCase();
+    document.getElementById("demo8").innerHTML = "Trimmed text: " + text.trim();
+     
+   document.getElementById("demo9").innerHTML = "Trimmed text: " + text4.trimStart();  
+document.getElementById("demo10").innerHTML = "Trimmed text: " + text4.trimEnd();  
+document.getElementById("demo11").innerHTML = "pad start text: " + text6.padStart(5,"8");  
+document.getElementById("demo12").innerHTML = "pad end text: " + text6.padEnd(4,"x");    
+</script>
+</body>
+</html>

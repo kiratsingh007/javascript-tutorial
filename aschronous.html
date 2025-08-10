@@ -1,0 +1,21 @@
+<html>
+<body>
+<h2> callback function </h2>
+<p id="demo" > </p>
+
+<script>
+function mydisplayer(some){
+ document.getElementById("demo").innerHTML= some;  
+
+}
+function mycalculator(num1,num2,mycallback){
+   let sum =num1 + num2;
+    mycallback(sum);
+}
+ mycalculator(5,5,mydisplayer);
+  
+</script>
+
+
+</body>
+</html>

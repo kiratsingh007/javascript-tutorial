@@ -1,0 +1,39 @@
+
+<html>
+<body>
+  <h2>String Methods</h2>
+  <p id="demo"></p>
+  <p id="demo1"></p>
+  <p id="demo2"></p>
+  <p id="demo3"></p>
+<p id="demo4"></p>
+<p id="demo5"></p>
+<p id="demo6"></p>
+<p id="demo7"></p>
+
+ 
+  
+  <script>
+    let text = " hello my name is harkirat singh  and i ' am passionate about my career ";
+    let text1= "the rain is mainly in the spain";
+    
+    document.getElementById("demo").innerHTML = "index of search operation: " + text.indexOf("harkirat");
+    document.getElementById("demo1").innerHTML = "index of  lastsearch operation: " + text.lastIndexOf("about");
+    document.getElementById("demo2").innerHTML = "search methods : " + text.search(/i/);
+    document.getElementById("demo3").innerHTML = "match method: " + text1.match("ain");
+    document.getElementById("demo4").innerHTML = "match all method: " + text1.matchAll("ain");
+  document.getElementById("demo5").innerHTML = "match all method: " + text.includes("my");
+  document.getElementById("demo6").innerHTML = "match all method: " + text1.startsWith("hello");
+document.getElementById("demo7").innerHTML = "match all method: " + text1.endsWith("hello");
+    
+    
+
+    
+    
+
+    
+    
+
+</script>
+</body>
+</html>
